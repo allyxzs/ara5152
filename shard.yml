@@ -1,0 +1,10 @@
+name: ara5152
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Classic Consoles Chronicler — classic consoles chronicler with timeline, milestones, notes and retrospective (ARA 5152, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5152:
+    main: src/main.cr
