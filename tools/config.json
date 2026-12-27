@@ -1,0 +1,33 @@
+{
+ "n": 5152,
+ "name": "Classic Consoles Chronicler",
+ "function": "classic consoles chronicler with timeline, milestones, notes and retrospective",
+ "palette": "#bd93f9",
+ "layout": "console",
+ "port": 51520,
+ "defaults": [
+  24.0,
+  6.0,
+  3.0,
+  6.0
+ ],
+ "result": [
+  18.0,
+  3.0,
+  24.0,
+  25.0
+ ],
+ "inputs": [
+  "Memories to record (classic consoles)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"24\" y=\"40\" width=\"72\" height=\"40\" rx=\"18\" fill=\"none\" stroke=\"#bd93f9\" stroke-width=\"6\"/><path d=\"M42 52 v16 M34 60 h16\" stroke=\"#bd93f9\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"74\" cy=\"54\" r=\"5\" fill=\"#bd93f9\"/><circle cx=\"86\" cy=\"66\" r=\"5\" fill=\"#bd93f9\"/><path d=\"M44 40 q16-18 32 0\" fill=\"none\" stroke=\"#bd93f9\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
